@@ -12,5 +12,5 @@ void main() {
 
     enter = id && password && !exemployee;
 
-    System.out.printf("\t\t출입 허가 : %b\n", enter);
+    System.out.printf("\t\t출입 허가 : %b\n", enter); //
 }

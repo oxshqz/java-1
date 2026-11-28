@@ -1,3 +1,4 @@
+
 void main() {
     Scanner keyboard = new Scanner(System.in);
     int purchase, count, member;

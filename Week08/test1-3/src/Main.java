@@ -13,5 +13,5 @@ void main() {
 
     rent = age >= 21 && license >= 1 && !drunk;
 
-    System.out.printf("\t\t차량 렌트 가능 : %b\n", rent);
+    System.out.printf("\t\t차량 렌트 가능 : %b\n", rent); //
 }
